@@ -31,7 +31,7 @@ server/src: routes -> controllers -> models, + middleware/errorHandler
 Prerequisites: Node.js 18+, MongoDB running locally (or a MongoDB Atlas URI).
 
 ```bash
-git clone https://github.com/uddhav1001/expense-tracker.git && cd expense-tracker
+git clone https://github.com/rajnandiniipatil/Expense-tracker.git && cd expense-tracker
 
 # backend
 cd server
